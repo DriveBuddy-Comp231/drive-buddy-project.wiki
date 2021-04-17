@@ -8,6 +8,8 @@ DriveBuddy makes the whole process much easier for license candidates to choose 
 
 ![DriveBuddy Logo](https://raw.githubusercontent.com/DriveBuddy-Comp231/drive-buddy-project/main/client/src/assets/drive-buddy-logo.png)
 
+[Go to the website!](https://drive-buddy.herokuapp.com/)
+
 The project was implemented by the DriveBuddy development team and hosted on Heroku as well as its open-source code on GitHub.
 
 ## How to install
