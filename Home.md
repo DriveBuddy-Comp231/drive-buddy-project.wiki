@@ -6,7 +6,7 @@ In the present scenario, driving license candidates communicate with driving ins
 
 DriveBuddy makes the whole process much easier for license candidates to choose from a wide list of driving lesson providers based on their language, ratings, feedback, gender, years of experiences, location, vehicle, and much more!
 
-
+![DriveBuddy Logo](https://raw.githubusercontent.com/DriveBuddy-Comp231/drive-buddy-project/main/client/src/assets/drive-buddy-logo.png)
 
 The project was implemented by the DriveBuddy development team and hosted on Heroku as well as its open-source code on GitHub.
 
